@@ -4,3 +4,11 @@ These are the old twitter and Facebook web page(these are the wrong):
 Twitter:
 https://twitter.com/ChooseYourCar2
 Facebook:
+
+DATE: 29/10/2019 17:30 via Discord
+ 
+Requirement achieved from previous session: yes, but in need of change due to misunderstanding. 
+Participants: Valentin Stoyanov, David Utrilla, Ángel Gamero, Pepe Arias
+Order of the day: Studying github and maven projects, and learn to use it.
+Agreement of the parts: correction to previous errors.
+
