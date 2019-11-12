@@ -5,6 +5,10 @@ Twitter:
 https://twitter.com/ChooseYourCar2
 Facebook:
 
+DATE: 14/10/2019 18:00
+
+On this seasson of work, we calculated the costs of our company to be be able to stay alive in order to calcule how much money we would need to earn from each project in order to stay alive as a company. We calculated the cheaper price taking into account the cost of the office, internet conenction, fees, web server, domainand and location, cloud server, publicity on social media, electricity, salaries and cleanning staff.
+
 DATE: 29/10/2019 17:30 via Discord
  
 Requirement achieved from previous session: yes, but in need of change due to misunderstanding. 
