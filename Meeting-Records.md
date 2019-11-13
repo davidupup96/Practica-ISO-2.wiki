@@ -35,6 +35,7 @@ Agreement of the parts:
  Pepe Arias and valentin Stoyanov: assigning information to use cases on Visual Paradign.
 
 DATE: 12/11/2019 17:30 on the ALU room
+
 Requirement achieved from previous sessions: yes.
 Participants: Valentin Stoyanov, David Utrilla, Ángel Gamero, Pepe Arias
 Order of the day:rework of the use cases and iterations, study of concepts and models in order to implement our project
