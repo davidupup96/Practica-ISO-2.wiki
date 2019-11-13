@@ -34,7 +34,7 @@ Agreement of the parts:
  David Utrilla and Ángel Gamero:correction of the excell related to the RADIT model .
  Pepe Arias and valentin Stoyanov: assigning information to use cases on Visual Paradign.
 
-DATE: 12/11/2019 17:30 on the ALU room
+DATE: 12/11/2019 15:30 on the ALU room
 
 Requirement achieved from previous sessions: yes.
 Participants: Valentin Stoyanov, David Utrilla, Ángel Gamero, Pepe Arias
