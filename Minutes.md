@@ -1,4 +1,4 @@
-DATE: 07/10/2019 18:00
+## DATE: 07/10/2019 18:00
 
 Participants: Valentin Stoyanov, David Utrilla, Ángel Gamero, Pepe Arias
 Order of the day: Start of the lab project. Creation of the web page.
@@ -9,13 +9,13 @@ Twitter:
 https://twitter.com/ChooseYourCar2
 
 
-DATE: 14/10/2019 18:00
+## DATE: 14/10/2019 18:00
 
 Participants: Valentin Stoyanov, David Utrilla, Ángel Gamero, Pepe Arias
 
 On this seasson of work, we calculated the costs of our company to be be able to stay alive in order to calcule how much money we would need to earn from each project in order to stay alive as a company. We calculated the cheaper price taking into account the cost of the office, internet conenction,  web server, domainand and location, cloud server, publicity on social media, electricity, salaries and cleanning staff, appart from innitial cost to open the company itself.
 
-DATE: 29/10/2019 17:30 via Discord
+## DATE: 29/10/2019 17:30 via Discord
 
 Participants: Valentin Stoyanov, David Utrilla, Ángel Gamero, Pepe Arias
 
@@ -24,7 +24,7 @@ Participants: Valentin Stoyanov, David Utrilla, Ángel Gamero, Pepe Arias
 Order of the day: Studying github and maven projects, and learn to use it.
 Agreement of the parts: correction to previous errors.
 
-DATE: 07/11/2019 17:30 via Discord
+## DATE: 07/11/2019 17:30 via Discord
 
 Requirement achieved from previous sessions: yes, we corrected mistakes realated to the web page and the project we are doing.
 Participants: Valentin Stoyanov, David Utrilla, Ángel Gamero, Pepe Arias
@@ -33,21 +33,21 @@ Agreement of the parts:
  David Utrilla and Ángel Gamero:correction of the excell related to the RADIT model .
  Pepe Arias and valentin Stoyanov: assigning information to use cases on Visual Paradign.
 
-DATE: 12/11/2019 15:30 on the ALU room
+## DATE: 12/11/2019 15:30 on the ALU room
 
 Requirement achieved from previous sessions: yes.
 Participants: Valentin Stoyanov, David Utrilla, Ángel Gamero, Pepe Arias
 Order of the day:rework of the use cases and iterations, study of concepts and models in order to implement our project and start the implementation of the web page according to the needs of the bussiness
 Agreement to the parts:
-# Ángel & Pepe: implementation of the web page
-# Valentin and David: reworking the use cases and selection of iterations to work for our schedule
+Ángel & Pepe: implementation of the web page
+Valentin and David: reworking the use cases and selection of iterations to work for our schedule
 
-DATE: 14/11/2019 10:00 on the University classroom 0.06 after a tutorship
+## DATE: 14/11/2019 10:00 on the University classroom 0.06 after a tutorship
 Requirement achieved from previous sessions:partially
 Participants: Valentin Stoyanov, David Utrilla, Ángel Gamero.
 Order of the day: finishing of the web page, distribution of the iterations and making of the decision of iteration's deadline.
 Agreement of the parts: 
-# Valentin: It1 & It2
-# David: It3 & It6
-# Ángel: It4
-# Pepe: It5
+Valentin: It1 & It2
+David: It3 & It6
+Ángel: It4
+Pepe: It5
