@@ -4,10 +4,9 @@ Participants: Valentin Stoyanov, David Utrilla, Ángel Gamero, Pepe Arias
 Order of the day: Start of the lab project. Creation of the web page.
 
 On this seasons of work, have a meeting and decide to make the  web page, also we make the twitter and the facebook web page, although later we understood that we are wrong ; because we made those pages thinking it is for one work of our company and not about our company per se. Now we are working on a really good web page and the official twitter and  the facebook as well.
-These are the old twitter and Facebook web page(these are the wrong):
+This is the old twitter account:
 Twitter:
 https://twitter.com/ChooseYourCar2
-Facebook:
 
 
 DATE: 14/10/2019 18:00
@@ -38,4 +37,17 @@ DATE: 12/11/2019 15:30 on the ALU room
 
 Requirement achieved from previous sessions: yes.
 Participants: Valentin Stoyanov, David Utrilla, Ángel Gamero, Pepe Arias
-Order of the day:rework of the use cases and iterations, study of concepts and models in order to implement our project
+Order of the day:rework of the use cases and iterations, study of concepts and models in order to implement our project and start the implementation of the web page according to the needs of the bussiness
+Agreement to the parts:
+# Ángel & Pepe: implementation of the web page
+# Valentin and David: reworking the use cases and selection of iterations to work for our schedule
+
+DATE: 14/11/2019 10:00 on the University classroom 0.06 after a tutorship
+Requirement achieved from previous sessions:partially
+Participants: Valentin Stoyanov, David Utrilla, Ángel Gamero.
+Order of the day: finishing of the web page, distribution of the iterations and making of the decision of iteration's deadline.
+Agreement of the parts: 
+# Valentin: It1 & It2
+# David: It3 & It6
+# Ángel: It4
+# Pepe: It5
