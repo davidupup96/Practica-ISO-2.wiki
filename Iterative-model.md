@@ -20,3 +20,4 @@ https://drive.google.com/file/d/1Gfmt5xnZIgQzuQ7vCKVFjZfOuOiQQpJd/view?usp=shari
 -Analisys complete for iteratio 1 (Reserve)
 --Added Analysis Class model for Use case Reserve
 --Added EscAlt Reserve date already reserved
+https://drive.google.com/file/d/10o6Xr6jMQ4U0yMlY4J6_smKa6UZMPT5K/view?usp=sharing
