@@ -19,3 +19,4 @@ https://drive.google.com/file/d/1Gfmt5xnZIgQzuQ7vCKVFjZfOuOiQQpJd/view?usp=shari
 --Added new specification for Mechanic actor
 -Analisys complete for iteratio 1 (Reserve)
 --Added Analysis Class model for Use case Reserve
+--Added EscAlt Reserve date already reserved
