@@ -4,10 +4,17 @@ There are 3 levels of priority:
 -High: this kind must be the first type of iteration implemented, and after every high priority level you continue with medium.We are going to assign the value 1 to the lower iteration level
 
 
-14/11/2019 16:00 Valentin Stoyanov
--Design complete for iteration 1
+14/11/2019 16:00 Valentin Stoyanov VP Version 0.1.0
+-Design complete for iteration 1 (Reserve)
 --New Use case Reserve 
 --Set priority level on reserve to high
 --New Actor Mechanic
 --Added description for Reserve and Mechanic
 https://drive.google.com/file/d/1Gfmt5xnZIgQzuQ7vCKVFjZfOuOiQQpJd/view?usp=sharing
+
+15/11/2019 14:00 Valentin Stoyanov VP Version 0.2.0
+-Design complete for iteration 2 (Order Replacement Parts)
+--Added new use case Order Replacement Parts
+--Added specification and priority level on use case Order Replacements Parts
+--Added new specification for Mechanic actor
+-Analisys complete for iteratio 1 (Reserve)
