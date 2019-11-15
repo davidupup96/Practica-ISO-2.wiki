@@ -18,3 +18,4 @@ https://drive.google.com/file/d/1Gfmt5xnZIgQzuQ7vCKVFjZfOuOiQQpJd/view?usp=shari
 --Added specification and priority level on use case Order Replacements Parts
 --Added new specification for Mechanic actor
 -Analisys complete for iteratio 1 (Reserve)
+--Added Analysis Class model for Use case Reserve
