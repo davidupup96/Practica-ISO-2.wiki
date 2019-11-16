@@ -25,6 +25,7 @@ https://drive.google.com/file/d/10o6Xr6jMQ4U0yMlY4J6_smKa6UZMPT5K/view?usp=shari
 16/11/2019 11:00 Valentin Stoyanov VP Version 0.3.0
 -Design completed for iteration 1 (Reserve)
 --Added general class diagram
+--Added an interface to give modularity
 -Analysis completed for iteration 2 (Order Replacement Parts)
 --Added Class Analysis Model for use case Order Replacement Parts
 --Added EscPpal Order Replacement Parts
