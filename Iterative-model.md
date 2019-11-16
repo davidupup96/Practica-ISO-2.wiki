@@ -33,7 +33,7 @@ https://drive.google.com/file/d/10o6Xr6jMQ4U0yMlY4J6_smKa6UZMPT5K/view?usp=shari
 https://drive.google.com/file/d/1Nl-VaWHRp_kbcgMVgCUvil3AoTz-ZBuO/view?usp=sharing
 
 16/11/2019 10:45 David Utrilla Patón VP Version 0.4.0
--Requirements completed for iteration 1 (Reserve)
+-Requirements completed for iteration 3 (Generate Bill)
 --Added new use case "Generate bill"
 --Added new actor "DDBB"
 --Added description for "Generate bill" and "DDBB"
