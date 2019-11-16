@@ -22,7 +22,7 @@ https://drive.google.com/file/d/1Gfmt5xnZIgQzuQ7vCKVFjZfOuOiQQpJd/view?usp=shari
 --Added EscAlt Reserve date already reserved
 https://drive.google.com/file/d/10o6Xr6jMQ4U0yMlY4J6_smKa6UZMPT5K/view?usp=sharing
 
-16/11/2019 11:00 Valentin Stoyanov VP Version 0.3.0
+16/11/2019 10:05 Valentin Stoyanov VP Version 0.3.0
 -Design completed for iteration 1 (Reserve)
 --Added general class diagram
 --Added an interface to give modularity
