@@ -31,3 +31,11 @@ https://drive.google.com/file/d/10o6Xr6jMQ4U0yMlY4J6_smKa6UZMPT5K/view?usp=shari
 --Added EscPpal Order Replacement Parts
 --Added EscAlt Order Replacement Parts | Part not avaliable
 https://drive.google.com/file/d/1Nl-VaWHRp_kbcgMVgCUvil3AoTz-ZBuO/view?usp=sharing
+
+16/11/2019 10:45 David Utrilla Patón VP Version 0.4.0
+-Requirements completed for iteration 1 (Reserve)
+--Added new use case "Generate bill"
+--Added new actor "DDBB"
+--Added description for "Generate bill" and "DDBB"
+--Set priority level on "Generate bill"to high
+https://drive.google.com/file/d/1Eu8-5NPHbqxpNVo4KJcUzq-eNMAqy__n/view?usp=sharing
