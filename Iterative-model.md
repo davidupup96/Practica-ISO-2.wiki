@@ -5,7 +5,7 @@ There are 3 levels of priority:
 
 
 14/11/2019 16:00 Valentin Stoyanov VP Version 0.1.0
--Design complete for iteration 1 (Reserve)
+-Requirements complete for iteration 1 (Reserve)
 --New Use case Reserve 
 --Set priority level on reserve to high
 --New Actor Mechanic
