@@ -13,7 +13,7 @@ There are 3 levels of priority:
 https://drive.google.com/file/d/1Gfmt5xnZIgQzuQ7vCKVFjZfOuOiQQpJd/view?usp=sharing
 
 15/11/2019 14:00 Valentin Stoyanov VP Version 0.2.0
--Design complete for iteration 2 (Order Replacement Parts)
+-Requierements fase complete for iteration 2 (Order Replacement Parts)
 --Added new use case Order Replacement Parts
 --Added specification and priority level on use case Order Replacements Parts
 --Added new specification for Mechanic actor
@@ -21,3 +21,7 @@ https://drive.google.com/file/d/1Gfmt5xnZIgQzuQ7vCKVFjZfOuOiQQpJd/view?usp=shari
 --Added Analysis Class model for Use case Reserve
 --Added EscAlt Reserve date already reserved
 https://drive.google.com/file/d/10o6Xr6jMQ4U0yMlY4J6_smKa6UZMPT5K/view?usp=sharing
+
+16/11/2019 11:00 Valentin Stoyanov VP Version 0.3.0
+-Design completed for iteration 1 (Reserve)
+-Analysis completed for iteration 2 (Order Replacement Parts)
