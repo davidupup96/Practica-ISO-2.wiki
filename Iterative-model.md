@@ -30,3 +30,4 @@ https://drive.google.com/file/d/10o6Xr6jMQ4U0yMlY4J6_smKa6UZMPT5K/view?usp=shari
 --Added Class Analysis Model for use case Order Replacement Parts
 --Added EscPpal Order Replacement Parts
 --Added EscAlt Order Replacement Parts | Part not avaliable
+https://drive.google.com/file/d/1Nl-VaWHRp_kbcgMVgCUvil3AoTz-ZBuO/view?usp=sharing
