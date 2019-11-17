@@ -40,7 +40,7 @@ https://drive.google.com/file/d/1Nl-VaWHRp_kbcgMVgCUvil3AoTz-ZBuO/view?usp=shari
 --Set priority level on "Generate bill"to high
 https://drive.google.com/file/d/1Eu8-5NPHbqxpNVo4KJcUzq-eNMAqy__n/view?usp=sharing
 
-1/11/2019 09:23 David Utrilla VP Version 0.5.0
+17/11/2019 09:23 David Utrilla VP Version 0.5.0
 -Analisis completed for iteration 3 (Generate Bill)
 --Added comunnication diagram
 --Added EscPpal Generate Bill
@@ -48,3 +48,8 @@ https://drive.google.com/file/d/1Eu8-5NPHbqxpNVo4KJcUzq-eNMAqy__n/view?usp=shari
 -Requirements completed for iteration 4 (Update Warehouse)
 --Added new use case"Update warehouse"
 https://drive.google.com/file/d/1OqOyvxamoDpLemSPSgxzzqAUupOq-O5x/view?usp=sharing
+
+17/11/2019 13:00 Valentin Stoyanov VP Version 0.6.0
+-Modified Use Case Diagram to fit Data Base
+-Modified Analysis model for Order Replacement parts to fit data base as actor
+-Design class diagram modified to implements Order Replacements Parts
