@@ -49,7 +49,8 @@ https://drive.google.com/file/d/1Eu8-5NPHbqxpNVo4KJcUzq-eNMAqy__n/view?usp=shari
 --Added new use case"Update warehouse"
 https://drive.google.com/file/d/1OqOyvxamoDpLemSPSgxzzqAUupOq-O5x/view?usp=sharing
 
-17/11/2019 13:00 Valentin Stoyanov VP Version 0.6.0
+17/11/2019 12:50 Valentin Stoyanov VP Version 0.6.0
 -Modified Use Case Diagram to fit Data Base
 -Modified Analysis model for Order Replacement parts to fit data base as actor
 -Design class diagram modified to implements Order Replacements Parts
+-Implementation for reserve (iteration 1 completed and pushed to repository)
