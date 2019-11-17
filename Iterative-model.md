@@ -39,3 +39,12 @@ https://drive.google.com/file/d/1Nl-VaWHRp_kbcgMVgCUvil3AoTz-ZBuO/view?usp=shari
 --Added description for "Generate bill" and "DDBB"
 --Set priority level on "Generate bill"to high
 https://drive.google.com/file/d/1Eu8-5NPHbqxpNVo4KJcUzq-eNMAqy__n/view?usp=sharing
+
+1/11/2019 09:23 David Utrilla VP Version 0.5.0
+-Analisis completed for iteration 3 (Generate Bill)
+--Added comunnication diagram
+--Added EscPpal Generate Bill
+--Added EscPpal Generate Bill | No data
+-Requirements completed for iteration 4 (Update Warehouse)
+--Added new use case"Update warehouse"
+https://drive.google.com/file/d/1OqOyvxamoDpLemSPSgxzzqAUupOq-O5x/view?usp=sharing
