@@ -80,4 +80,4 @@ https://drive.google.com/file/d/1gScXcwHpgzyIQdNlsmJfcPpxBL7AKXG-/view?usp=shari
 -Added New Actor Client
 -Added Description for use case Make Payment
 -Added Description for actor Client
-https://www.luminpdf.com/viewer/5dd27867ae7a710019cedc07
+https://drive.google.com/file/d/1Z-JvqPHuyKXa4vHKh93mINlZWCy9wT6N/view?usp=sharing
