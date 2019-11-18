@@ -74,3 +74,10 @@ https://drive.google.com/file/d/1gScXcwHpgzyIQdNlsmJfcPpxBL7AKXG-/view?usp=shari
 </dependency>
 --Tested it1 of src/test/java/it1_testing
 -Pushed tested version to master branch 
+
+18/11/2019 11:50 Ángel Gamero VP version 0.7.1
+-Modified Use Case Diagram to fit Data Base
+-Added New Actor Client
+-Added Description for use case Make Payment
+-Added Description for actor Client
+https://drive.google.com/drive/u/0/folders/1rG0OhahLgiWU_xYWQAPZcsgWyVhbRHvZ
