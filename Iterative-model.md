@@ -61,3 +61,16 @@ https://drive.google.com/file/d/1A2p50xd2iUzwwN7NMgTKvzQtuxd7S97F/view?usp=shari
 -Added EscPpal Update Warehouse | Same data
 -Added the class diagram of iteration 6(Generate a bill) to the general class diagram
 https://drive.google.com/file/d/1gScXcwHpgzyIQdNlsmJfcPpxBL7AKXG-/view?usp=sharing
+
+19/11/2019 10:20 Valentin Stoyanov 
+-Added new functionalities (it2) to branch features
+-Added to development branch the finished implementation for it2
+-Testing will be done Via maven 
+--Added new dependecies for TestNG framework
+	<dependency>
+    <groupId>org.testng</groupId>
+    <artifactId>testng</artifactId>
+    <version>6.14.2</version>
+</dependency>
+--Tested it1 of src/test/java/it1_testing
+-Pushed tested version to master branch 
