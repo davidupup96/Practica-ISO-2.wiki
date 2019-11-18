@@ -33,7 +33,7 @@ https://drive.google.com/file/d/10o6Xr6jMQ4U0yMlY4J6_smKa6UZMPT5K/view?usp=shari
 https://drive.google.com/file/d/1Nl-VaWHRp_kbcgMVgCUvil3AoTz-ZBuO/view?usp=sharing
 
 16/11/2019 10:45 David Utrilla Patón VP Version 0.4.0
--Requirements completed for iteration 3 (Generate Bill)
+-Requirements completed for iteration 6 (Generate Bill)
 --Added new use case "Generate bill"
 --Added new actor "DDBB"
 --Added description for "Generate bill" and "DDBB"
@@ -41,11 +41,11 @@ https://drive.google.com/file/d/1Nl-VaWHRp_kbcgMVgCUvil3AoTz-ZBuO/view?usp=shari
 https://drive.google.com/file/d/1Eu8-5NPHbqxpNVo4KJcUzq-eNMAqy__n/view?usp=sharing
 
 17/11/2019 09:23 David Utrilla VP Version 0.5.0
--Analisis completed for iteration 3 (Generate Bill)
+-Analisis completed for iteration 6 (Generate Bill)
 --Added comunnication diagram
 --Added EscPpal Generate Bill
 --Added EscPpal Generate Bill | No data
--Requirements completed for iteration 4 (Update Warehouse)
+-Requirements completed for iteration 3 (Update Warehouse)
 --Added new use case"Update warehouse"
 https://drive.google.com/file/d/1OqOyvxamoDpLemSPSgxzzqAUupOq-O5x/view?usp=sharing
 
@@ -55,3 +55,9 @@ https://drive.google.com/file/d/1OqOyvxamoDpLemSPSgxzzqAUupOq-O5x/view?usp=shari
 -Design class diagram modified to implements Order Replacements Parts
 -Implementation for reserve (iteration 1 completed and pushed to repository)
 https://drive.google.com/file/d/1A2p50xd2iUzwwN7NMgTKvzQtuxd7S97F/view?usp=sharing
+
+18/11/2019 10:04 David Utrilla VP Version 0.7.0
+-Added EscPpal Update Warehouse
+-Added EscPpal Update Warehouse | Same data
+-Added the class diagram of iteration 6(Generate a bill) to the general class diagram
+https://drive.google.com/file/d/1gScXcwHpgzyIQdNlsmJfcPpxBL7AKXG-/view?usp=sharing
