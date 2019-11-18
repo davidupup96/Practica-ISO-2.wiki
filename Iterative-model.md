@@ -62,7 +62,7 @@ https://drive.google.com/file/d/1A2p50xd2iUzwwN7NMgTKvzQtuxd7S97F/view?usp=shari
 -Added the class diagram of iteration 6(Generate a bill) to the general class diagram
 https://drive.google.com/file/d/1gScXcwHpgzyIQdNlsmJfcPpxBL7AKXG-/view?usp=sharing
 
-19/11/2019 10:20 Valentin Stoyanov 
+18/11/2019 10:20 Valentin Stoyanov 
 -Added new functionalities (it2) to branch features
 -Added to development branch the finished implementation for it2
 -Testing will be done Via maven 
