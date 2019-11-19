@@ -91,3 +91,8 @@ https://drive.google.com/open?id=13FjPCHaZuKl4Hp9SFuXaETs_qNcjCvE5
 
 19/11/2019 13:39 Valentin Stoyanov 
 --Testing done for it2 Order Replacements Parts
+
+19/11/2019 1630 Ángel Gamero VP version 0.9.0
+-Added EscPpal Payment
+-Added EscAlt Payment Error
+https://drive.google.com/file/d/1uT2xCvyImzi1srBSVIET7ZLBiGl8qQpF/view?usp=sharing
