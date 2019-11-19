@@ -81,3 +81,10 @@ https://drive.google.com/file/d/1gScXcwHpgzyIQdNlsmJfcPpxBL7AKXG-/view?usp=shari
 -Added Description for use case Make Payment
 -Added Description for actor Client
 https://drive.google.com/file/d/1Z-JvqPHuyKXa4vHKh93mINlZWCy9wT6N/view?usp=sharing
+
+19/11//2019 09:05 Jose Antonio Arias Ramos VP version 0.8.0
+-Added new Use Case called "Cancel Reserve".
+-Set the priority level of "Cancel Reserve" to "High".
+-Added new Description for "Cancel Reserve".
+-Modified some mistakes from Use Case "Make Payment" which has a wrong Identificator from iteration 5 and it is in the 4th iteration.
+https://drive.google.com/open?id=13FjPCHaZuKl4Hp9SFuXaETs_qNcjCvE5
