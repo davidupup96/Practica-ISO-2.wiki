@@ -100,6 +100,7 @@ https://drive.google.com/file/d/1uT2xCvyImzi1srBSVIET7ZLBiGl8qQpF/view?usp=shari
 19/11/2019 17:40 David Utrilla VP version 0.10.0
 -Added new class to general class diagram "Update_Manager"
 -Added new method to DBBroker "update"
+-Added the implementation of the iteration 6
 https://drive.google.com/open?id=17MVdVRuVN7sdOhGP88sCW23mYBmWtxpG
 
 20/11/2019 10:30 Ángel Gamero VP version 0.11.0
@@ -108,3 +109,7 @@ https://drive.google.com/open?id=17MVdVRuVN7sdOhGP88sCW23mYBmWtxpG
 -Added new method payment to Interface
 -Added new method PayCreditCard to Payment_Manager
 https://drive.google.com/file/d/1fqYxI6yAfWZM-XK3Yz-DwnxFEaQKw7Ae/view?usp=sharing
+
+20/11/2019 9:30 David Utrilla
+-Added implementation of iteration 3 
+-Added testing of the iteration 6
