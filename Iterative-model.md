@@ -113,3 +113,9 @@ https://drive.google.com/file/d/1fqYxI6yAfWZM-XK3Yz-DwnxFEaQKw7Ae/view?usp=shari
 20/11/2019 9:30 David Utrilla
 -Added implementation of iteration 3 
 -Added testing of the iteration 6
+
+20/11/2019 12:05 Jose Antonio Arias Ramos VP version 0.12.0
+-Added Analysis Diagram of "Cancel Reserve" Use Case from it05
+-Added EscPpal Cancel Reserve
+-Added EscAlt Cancel Reserve
+https://drive.google.com/open?id=16lYKbCo79grTT_En3LnXNn3V59-FhqfJ
