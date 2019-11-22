@@ -123,3 +123,8 @@ https://drive.google.com/open?id=16lYKbCo79grTT_En3LnXNn3V59-FhqfJ
 21/11/2019 12:07 Jose Antonio Arias Ramos VP verison 0.13.0
 -Completed Design phase of iteration 05 (Cancel Reserve).
 https://drive.google.com/open?id=1mmZsIrOsxDfcjjXDTC3QGhQ_ObKaOEch
+
+22/11/2019 20:24 Jose Antonio Arias Ramos upload new commit in Java
+-Added new Package called it05.
+-Added new interface to it05 called interface_cancelReserve.
+-Added new class to it05 called cancelReserve.
