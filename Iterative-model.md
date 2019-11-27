@@ -120,7 +120,7 @@ https://drive.google.com/file/d/1fqYxI6yAfWZM-XK3Yz-DwnxFEaQKw7Ae/view?usp=shari
 -Added EscAlt Cancel Reserve
 https://drive.google.com/open?id=16lYKbCo79grTT_En3LnXNn3V59-FhqfJ
 
-21/11/2019 12:07 David Utrilla 
+21/11/2019 9:40 David Utrilla 
 -Added testing of the iteration 3
 
 21/11/2019 12:07 Jose Antonio Arias Ramos VP verison 0.13.0
