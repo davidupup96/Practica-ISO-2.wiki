@@ -71,3 +71,11 @@ Valentin: It1 & It2
 David: It3 & It6
 Ángel: It4
 Pepe: It5
+
+## DATE: 27/11/ 2019 16:00 via discord
+Requirments achieved from previous sessions: ending every iteration acording to schedule
+
+Participants: David Utrilla, Ángel Gamero
+
+Order of the day: allowing comments on the web-page
+
