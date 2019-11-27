@@ -76,6 +76,12 @@ Pepe: It5
 Requirments achieved from previous sessions: ending every iteration acording to schedule
 
 Participants: David Utrilla, Ángel Gamero
+(17:30 Valentin Stoyanov and Pepe Arias)
 
-Order of the day: allowing comments on the web-page
+Order of the day: allowing comments on the web-page, specifing the Software Configuration Management Process, improvement of the project according to the checklist. 
+
+Ángel:Comments on the web Page and Configuration Management Process
+David:Improvement of the project and Software Configuration Management Process
+Pepe:Improvement of the project
+Valentin: Improvement of the project
 
