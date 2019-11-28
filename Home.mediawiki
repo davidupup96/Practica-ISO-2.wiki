@@ -8,3 +8,6 @@ At first we identified the [[Functional Requierements|Functional Requierements]]
 The we created all the Social Media and we page   [[Social, Media and Links|Social, Media and Links]]
 
 Following the [https://docs.google.com/spreadsheets/d/1JKVP3qoSVUgKh48LEoATTzL925vxCsC8vo9MM-j5RBY/edit#gid=0  plan] we have created we have done the next iterations [[Iterative Model|Iterative Model]]
+
+We have also recorder in [[Minutes|this]] page all the meeting we have done.
+
