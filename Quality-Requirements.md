@@ -10,6 +10,6 @@ Security: To ensure the security of our system we have made sure that is protect
 9.Use of Components with Known Vulnerabilities<br>
 10.Insufficient Registration and Monitoring<br>
 
-Performance: To fulfill that our system perform rapidly and efficiently we have ensured to use adecuated variables and optimized methos and algorithms, using load testing and stress testing to test this characteristics.
+Performance: To fulfill that our system perform rapidly and efficiently we have ensured to use adecuated variables and optimized methos and algorithms, using load testing and stress testing to test this characteristics.<br>
 Compatibility
 Mantenibility
