@@ -15,4 +15,5 @@ In the [[Quality Requirements|Quality Requirements]]  page we have all the quali
 
 The maturity level of our system is Level 1 as we stated here [[ISO33000|ISO33000]], in this link there is also what we need to acomplish to reach maturity level 2
 
+Here is documentation of the Configuration Management Process: https://drive.google.com/open?id=1-Tyh4BpRXilGXEaOyiqpnXWW-JjQ84m-
 
