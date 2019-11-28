@@ -16,3 +16,4 @@ To fulfill that our system perform rapidly and efficiently we have ensured to us
 ### Compatibility:
 For this quality requirement we implemented common interfaces so they can be used in older versions and other compatible enviroments <br>
 ### Mantenibility:
+For this we have divided the project in modules, for the sake of resusability of the code and capability to be analyzed, modified and tested.
