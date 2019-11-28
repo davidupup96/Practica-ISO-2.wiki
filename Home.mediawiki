@@ -17,3 +17,5 @@ The maturity level of our system is Level 1 as we stated here [[ISO33000|ISO3300
 
 Here is documentation of the Configuration Management Process: https://drive.google.com/open?id=1-Tyh4BpRXilGXEaOyiqpnXWW-JjQ84m-
 
+
+We also made easier to see the traceability of the clases. https://docs.google.com/document/d/1fPVipKhUF56P_EYGfsRyv3ZR_Ozv6gu8AIRyB8KTLCI/edit?usp=sharing
