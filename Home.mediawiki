@@ -11,3 +11,6 @@ Following the [https://docs.google.com/spreadsheets/d/1JKVP3qoSVUgKh48LEoATTzL92
 
 We have also recorder in [[Minutes|this]] page all the meeting we have done.
 
+In the [[Quality Requierements|Quality Requierements]]  page we have all the quality requierements that or systems must acomplish
+
+
