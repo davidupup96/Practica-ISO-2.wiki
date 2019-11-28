@@ -13,4 +13,6 @@ We have also recorder in [[Minutes|this]] page all the meeting we have done.
 
 In the [[Quality Requirements|Quality Requirements]]  page we have all the quality requierements that or systems must acomplish
 
+The maturity level of our system is Level 1 as we stated here [[ISO33000|ISO33000]], in this link there is also what we need to acomplish maturity level 2
+
 
