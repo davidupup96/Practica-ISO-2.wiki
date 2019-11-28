@@ -14,5 +14,5 @@ To ensure the security of our system we have made sure that is protected against
 ### Performance: 
 To fulfill that our system perform rapidly and efficiently we have ensured to use adecuated variables and optimized methos and algorithms, using load testing and stress testing to test this characteristics.<br>
 ### Compatibility:
-
+For this quality requirement we implemented common interfaces so they can be used in older versions and other compatible enviroments <br>
 ### Mantenibility:
