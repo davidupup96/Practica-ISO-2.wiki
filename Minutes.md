@@ -85,3 +85,10 @@ David:Improvement of the project and Software Configuration Management Process
 Pepe:Improvement of the project
 Valentin: Improvement of the project
 
+## DATE 28/11/2019 11:3 on ALU
+
+Requirements achieved from previous sessions: in progress.
+
+Participants: Pepe Arias, Ángel Gamero, Valentin Stoyanov.
+
+Order of the day: continue working on previous meeting order of the day.
