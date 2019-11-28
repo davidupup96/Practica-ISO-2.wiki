@@ -1,4 +1,4 @@
-<pre>
+
 There are 3 levels of priority:
 -Low: This iteration is the less priority level, and has to be implemented the lastest. We are going to assign the value 3 to the lower iteration level
 -Medium: this kind of iteration must be implemented before the low level one and after High priority level.We are going to assign the value  2 to the lower iteration level
@@ -134,4 +134,3 @@ https://drive.google.com/open?id=1mmZsIrOsxDfcjjXDTC3QGhQ_ObKaOEch
 -Added new Package called it05.
 -Added new interface to it05 called interface_cancelReserve.
 -Added new class to it05 called cancelReserve.
-<pre>
