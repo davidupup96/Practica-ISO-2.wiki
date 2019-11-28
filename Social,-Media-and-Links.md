@@ -7,4 +7,4 @@ Twitter:
 
 Linkedin: https://www.linkedin.com/in/infomine-custodio-62652a197/
 
-[link](https://www.linkedin.com/in/infomine-custodio-62652a197/){:target="_blank"}
+<a href="https://www.linkedin.com/in/infomine-custodio-62652a197/" target="_blank">Hello, world!</a>
