@@ -7,8 +7,7 @@ At first we identified the [[Functional Requierements|Functional Requierements]]
 
 The we created all the Social Media and we page   [[Social, Media and Links|Social, Media and Links]]
 
-
-
+Following the plan we have created we have done the next iterations [[Iterative Model|Iterative Model]]
 
 
 
