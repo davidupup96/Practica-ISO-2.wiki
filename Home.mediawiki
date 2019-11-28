@@ -1,4 +1,4 @@
-<pre>
+
 Welcome to the Practica-ISO-2 wiki!
 
 This wiki will explain what our experience while designing and producing our project for the class of Software Ingeneering 2, how our meetings went, what our expectations for each part were and what really happened.
@@ -7,10 +7,4 @@ At first we identified the [[Functional Requierements|Functional Requierements]]
 
 The we created all the Social Media and we page   [[Social, Media and Links|Social, Media and Links]]
 
-Following the plan we have created we have done the next iterations [[Iterative Model|Iterative Model]]
-
-[[https://docs.google.com/spreadsheets/d/1JKVP3qoSVUgKh48LEoATTzL925vxCsC8vo9MM-j5RBY/edit#gid=0]]
-
-
-
-<pre>
+Following the [https://docs.google.com/spreadsheets/d/1JKVP3qoSVUgKh48LEoATTzL925vxCsC8vo9MM-j5RBY/edit#gid=0  plan] we have created we have done the next iterations [[Iterative Model|Iterative Model]]
