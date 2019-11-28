@@ -5,6 +5,8 @@ This wiki will explain what our experience while designing and producing our pro
 
 At first we identified the [[Functional Requierements|Functional Requierements]]
 
+The we created all the Social Media and we page   [[Social, Media and Links|Social, Media and Links]]
+
 
 
 
